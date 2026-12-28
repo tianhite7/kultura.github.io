@@ -1,90 +1,58 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kultura Collectiva · Contact</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Kultura Collectiva</title>
+  <meta name="description" content="Contact Kultura Collectiva for invitations, collaborations and media inquiries.">
+  <meta property="og:title" content="Contact | Kultura Collectiva">
+  <meta property="og:description" content="Contact Kultura Collectiva for invitations, collaborations and media inquiries.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://kulturacollectiva.online/images/share.jpg">
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  <header>
-    <nav class="nav">
-      <div class="nav-left">
-        <img src="images/Kultura Logo.png" alt="Logo Kultura Collectiva" class="logo-mark" />
-        <div>
-          <div class="brand-title">KULTURA COLLECTIVA</div>
-          <div class="brand-sub">Art collective · Yogyakarta</div>
-        </div>
-      </div>
-
-      </div>
-      <div class="nav-links">
-        <a href="index.html" class="nav-link">Home</a>
-        <a href="works.html" class="nav-link">Works</a>
-        <a href="about.html" class="nav-link">About</a>
-        <a href="programs.html" class="nav-link">Programs</a>
-        <a href="contact.html" class="nav-link active">Contact</a>
-      </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="images/mark.png" alt="" width="260" height="95">Kultura Collectiva</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="works.html">Works</a>
+      <a href="about.html">About</a>
+      <a href="programs.html">Programs</a>
+      <a href="publications.html">Publications</a>
+      <a href="contact.html" aria-current="page">Contact</a>
     </nav>
   </header>
 
-  <main class="page">
-    <section class="hero-single">
-      <div class="hero-label">Contact</div>
-      <h1 class="hero-title">For invitations, collaborations, or media inquiries.</h1>
-      <p class="hero-text" style="margin-top:12px;">
-        Please use the contacts below to reach Kultura Collectiva. Communication can be simple:
-        a short email, a DM, or a more detailed proposal — whichever works best for you.
-      </p>
-    </section>
-
-    <section class="section">
-      <div class="contact-layout">
-        <div class="contact-block">
-          <div class="contact-label">Main contact</div>
-          <ul class="contact-list">
-            <li><strong>Email</strong>: kulturacollectivayk@gmail.com</li>
-            <li><strong>Instagram</strong>: @kulturacollectiva</li>
-            <li><strong>Location</strong>: Jl.As-Samawat, no.178, RT 07, Tirtonirmolo, Kasihan, Bantul, Yogyakarta,
-              Indonesia</li>
-          </ul>
-        </div>
-
-        <div class="contact-block">
-          <div class="contact-label">Other links</div>
-          <div class="social-chips">
-            <a class="chip" href="https://wa.me/6282267894709" target="_blank">
-              WhatsApp
-            </a>
-
-            <a class="chip" href="https://instagram.com/kultura_collectiva" target="_blank">
-              Instagram
-            </a>
-
-            <a class="chip" href="https://youtube.com/@kulturacollectivayk" target="_blank">
-              YouTube
-            </a>
-          </div>
-
-          <p class="section-text" style="margin-top:8px;">
-            At certain moments, you can adapt these links to specific needs: a particular exhibition,
-            an open call, or a residency program.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <footer>
-      <span>© <span id="yearNow"></span> Kultura Collectiva.</span>
-      <span>Contact page</span>
-    </footer>
+  <main id="main">
+    <div class="wrap page-head">
+      <h1>Invitations, collaborations, and media inquiries</h1>
+      <p class="lead">A short email, a message, or a detailed proposal: whichever works best for you.</p>
+      <dl class="contact">
+        <div><dt>Email</dt><dd><a href="mailto:kulturacollectivayk@gmail.com">kulturacollectivayk@gmail.com</a></dd></div>
+        <div><dt>WhatsApp</dt><dd><a href="https://wa.me/6282267894709">+62 822 6789 4709</a></dd></div>
+        <div><dt>Instagram</dt><dd><a href="https://instagram.com/kultura_collectiva">@kultura_collectiva</a></dd></div>
+        <div><dt>YouTube</dt><dd><a href="https://youtube.com/@kulturacollectivayk">@kulturacollectivayk</a></dd></div>
+        <div><dt>Studio</dt><dd>Jl. As-Samawat No. 178, RT 07, Tirtonirmolo, Kasihan, Bantul, Yogyakarta, Indonesia</dd></div>
+      </dl>
+    </div>
   </main>
 
-  <script>
-    document.getElementById("yearNow").textContent = new Date().getFullYear();
-  </script>
+  <footer class="site-footer">
+    <div class="wrap">
+      <img class="footer-logo" src="images/logo-white.png" width="1000" height="504" alt="Kultura Collectiva logo: two carved beasts facing each other" loading="lazy">
+      <div>
+        <p>Art collective in Yogyakarta, Indonesia</p>
+        <p class="footer-links">
+          <a href="mailto:kulturacollectivayk@gmail.com">Email</a>
+          <a href="https://wa.me/6282267894709">WhatsApp</a>
+          <a href="https://instagram.com/kultura_collectiva">Instagram</a>
+          <a href="https://youtube.com/@kulturacollectivayk">YouTube</a>
+        </p>
+        <p class="copyright">© Kultura Collectiva</p>
+      </div>
+    </div>
+  </footer>
 </body>
-
 </html>
