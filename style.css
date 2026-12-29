@@ -187,6 +187,9 @@ details > div { padding-bottom: 20px; font-size: 18px; }
 .year h3 { font-size: 24px; margin-bottom: 4px; }
 .years { margin-top: clamp(40px, 5vw, 72px); }
 
+.program-photos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 18px; }
+.program-photos img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+
 /* Contact */
 .contact { display: grid; margin-top: clamp(40px, 5vw, 72px); border-bottom: 1px solid var(--line); }
 .contact div { display: grid; grid-template-columns: 1fr 3fr; gap: 4px 32px; border-top: 1px solid var(--line); padding: 22px 0; align-items: baseline; }
@@ -227,6 +230,7 @@ details > div { padding-bottom: 20px; font-size: 18px; }
   .gallery figure { grid-column: 1 / -1; }
   .gallery figure:nth-child(3n + 2) { margin-left: 18%; }
   .pubs .when, .pubs li > div { grid-column: 1 / -1; }
+  .program-photos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .viewer img { padding: 0; }
   .viewer-bar div { width: 100%; }
   .viewer button { flex: 1; }
