@@ -147,11 +147,8 @@ figcaption span { display: block; color: var(--soft); }
 
 /* Photos that open large */
 .zoom { position: relative; display: block; cursor: zoom-in; }
-.zoom::after {
-  content: ""; position: absolute; right: 0; bottom: 0; width: 44px; height: 44px;
-  background: var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2'%3E%3Cpath d='M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7'/%3E%3C/svg%3E") center / 22px no-repeat;
-}
-.zoom:hover::after { background-color: var(--ink); }
+.zoom img { transition: opacity 0.15s; }
+.zoom:hover img { opacity: 0.88; }
 
 /* Image viewer */
 .viewer { width: 100vw; height: 100dvh; max-width: none; max-height: none; border: 0; padding: 0; background: #000; color: #fff; }
